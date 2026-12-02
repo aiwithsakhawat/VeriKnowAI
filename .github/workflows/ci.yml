@@ -1,0 +1,37 @@
+name: VeriKnow AI CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  backend-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run pytest suite
+        env:
+          TESTING: "true"
+          USE_IN_MEMORY_QDRANT: "true"
+          USE_LOCAL_HASH_EMBEDDINGS: "true"
+        run: pytest backend/app/tests -v
+
+      - name: Run retrieval benchmark (demo mode)
+        run: python -m backend.app.evaluation.retrieval_eval --bench datasets/evaluation/benchmark.jsonl --top_k 5 --demo

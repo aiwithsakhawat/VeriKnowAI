@@ -1,0 +1,4 @@
+# Optional heavy ML / OCR / LangGraph dependencies for production GPU/CPU inference
+paddleocr==2.7.0.3
+sentence-transformers>=2.7.0
+langgraph>=0.1.0

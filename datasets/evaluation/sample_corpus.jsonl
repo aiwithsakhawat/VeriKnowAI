@@ -1,0 +1,5 @@
+{"chunk_id": 1, "document_id": 1, "page_number": 1, "language": "en", "text": "Python is a high-level, interpreted programming language used in FastAPI web backends and AI pipelines."}
+{"chunk_id": 2, "document_id": 1, "page_number": 2, "language": "en", "text": "VeriKnow AI uses PyMuPDF for PDF text extraction, PaddleOCR for scanned pages, and Qdrant for vector search."}
+{"chunk_id": 3, "document_id": 2, "page_number": 1, "language": "ur", "text": "پاکستان کی قومی زبان اردو ہے اور جامعات میں تعلیمی پالیسی اردو اور انگریزی دونوں زبانوں میں شائع ہوتی ہے۔"}
+{"chunk_id": 4, "document_id": 2, "page_number": 2, "language": "en", "text": "Students must maintain at least 75 percent attendance in every course to appear in final examinations."}
+{"chunk_id": 5, "document_id": 3, "page_number": 1, "language": "en", "text": "Hybrid retrieval combines Okapi BM25 lexical scoring with dense BGE-M3 semantic embeddings and cross-encoder reranking."}
